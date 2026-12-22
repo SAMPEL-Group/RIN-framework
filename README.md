@@ -1,7 +1,7 @@
 # RIN-framework
 
 Build residue interaction networks from a matching GRO topology and DCD trajectory.
-The analysis code is version **0.19.0**. Each node is a physical
+The analysis code is version **0.20.0**. Each node is a physical
 `(subunit_id, residue_id)` pair; different copies of the same residue remain distinct.
 
 - **Trajectory analysis:** [RIN_Workflow.ipynb](notebooks/RIN_Workflow.ipynb) runs topology
@@ -13,7 +13,7 @@ The analysis code is version **0.19.0**. Each node is a physical
   Its minimum-heavy-atom `<6 Å` definition is separate from the trajectory workflow's
   CA `≤8 Å` definition. Tutorial provenance remains in [manifest.json](tutorial/manifest.json).
 
-## Optional genome–protein interface workflow
+## Optional genome–protein interface workflow (Added in 0.20.0)
 
 For canonical DNA and protein complexes, see the [genome workflow](genome/README.md)
 and [Jupyter tutorial](tutorial/Genome_Protein_Interface_RIN.ipynb). This optional
